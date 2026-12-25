@@ -1,6 +1,32 @@
 {
-  "atualizado_em": "2026-12-24",
+  "atualizado_em": "2026-12-25",
   "noticias": [
+    {
+      "id": "tce-sp-tce-sp-questiona-licitacao-de-r-18-5-milhoes-para-alu-2026-12-25",
+      "data": "2026-12-25",
+      "categoria": "Tribunal de Contas",
+      "orgao": "TCE-SP · Tribunal de Contas do Estado de São Paulo",
+      "orgao_grupo": "TCE-SP",
+      "uf": "SP",
+      "titulo": "TCE-SP questiona licitação de R$ 18,5 milhões para aluguel de veículos em Hortolândia",
+      "resumo": "O Tribunal de Contas do Estado de São Paulo manteve medidas cautelares que suspendem o andamento de licitação da Prefeitura de Hortolândia voltada à locação de frota. O procedimento, estimado em R$ 18,5 milhões, foi alvo de questionamentos sobre preços, planejamento e exigências técnicas do edital. A administração municipal reconheceu inconsistências em alguns itens após impugnações apresentadas por empresas e interessados.",
+      "fonte": "NCNews",
+      "url": "https://ncnews.com.br/2026/12/25/licitacao-hortolandia-18-milhoes-veiculos-tce/",
+      "auto": true
+    },
+    {
+      "id": "tce-rj-fundacao-saude-suspende-licitacao-de-manutencao-de-ho-2026-12-24",
+      "data": "2026-12-24",
+      "categoria": "Tribunal de Contas",
+      "orgao": "TCE-RJ · Tribunal de Contas do Estado do Rio de Janeiro",
+      "orgao_grupo": "TCE-RJ",
+      "uf": "RJ",
+      "titulo": "Fundação Saúde suspende licitação de manutenção de hospitais após apontamento de erros em planilhas",
+      "resumo": "A Fundação Saúde suspendeu por tempo indeterminado uma licitação de R$ 188,9 milhões voltada à manutenção de hospitais. A suspensão ocorreu após empresas apontarem falhas e centenas de erros em planilhas do edital. O processo também foi alvo de representação com pedido de paralisação no Tribunal de Contas do Estado.",
+      "fonte": "Tempo Real",
+      "url": "https://temporealrj.com/fundacao-saude-suspende-licitacao-de-r-188-milhoes/",
+      "auto": true
+    },
     {
       "id": "tce-ro-tce-ro-suspende-licitacao-de-r-24-milhoes-da-seduc-pa-2026-12-24",
       "data": "2026-12-24",
@@ -38,6 +64,45 @@
       "resumo": "O prefeito de Xambioá decretou a redução de salários do alto escalão e determinou a extinção de contratos com três empresas. Uma das companhias afetadas é investigada pelo Ministério Público e recebeu mais de R$ 1,2 milhão da prefeitura. A medida decorre de dificuldades financeiras e busca priorizar serviços essenciais.",
       "fonte": "AF Notícias",
       "url": "https://afnoticias.com.br/blog-do-arnaldo-filho/de-volta-ao-cargo-prefeito-de-xambioa-corta-o-proprio-salario-e-rompe-contratos-com-tres-empresas",
+      "auto": true
+    },
+    {
+      "id": "tce-to-tce-to-encaminha-ao-tcu-e-cgu-dados-sobre-divergencia-2026-12-23",
+      "data": "2026-12-23",
+      "categoria": "Tribunal de Contas",
+      "orgao": "TCE-TO · Conselheira Doris de Miranda Coutinho",
+      "orgao_grupo": "TCE-TO",
+      "uf": "TO",
+      "titulo": "TCE-TO encaminha ao TCU e CGU dados sobre divergências em contrato do Ceasa de Gurupi",
+      "resumo": "O Tribunal de Contas do Estado do Tocantins identificou divergências em contrato de ampliação do Ceasa de Gurupi, no valor de R$ 4,3 milhões, envolvendo dados da empresa contratada e datas de assinatura. Como os recursos são federais, a relatora determinou o envio do caso ao Tribunal de Contas da União e à Controladoria-Geral da União. O procedimento foi arquivado no âmbito estadual por questão de competência.",
+      "fonte": "Jornal Opção | Tocantins",
+      "url": "https://tocantins.jornalopcao.com.br/noticias/tce-aciona-tcu-e-cgu-apos-identificar-divergencias-em-contrato-de-r-43-milhoes-para-ampliacao-do-ceasa-de-gurupi-607256/",
+      "auto": true
+    },
+    {
+      "id": "tj-rn-justica-nega-mandado-de-seguranca-que-pedia-anulacao-d-2026-12-23",
+      "data": "2026-12-23",
+      "categoria": "Justiça / Mandado de segurança",
+      "orgao": "TJ-RN · Vara Única da Comarca de Santo Antônio",
+      "orgao_grupo": "TJ-RN",
+      "uf": "RN",
+      "titulo": "Justiça nega mandado de segurança que pedia anulação de pregão em Santo Antônio",
+      "resumo": "A Justiça potiguar negou mandado de segurança impetrado por empresa desclassificada em pregão eletrônico para locação de veículos no município de Santo Antônio. A autora alegava exigências não previstas em edital e cerceamento de defesa na análise de recursos, mas o magistrado entendeu que não houve comprovação de ilegalidade. A decisão destacou que o menor lance não garante a vitória na licitação sem a devida comprovação da viabilidade econômica da proposta.",
+      "fonte": "BNews RN",
+      "url": "https://www.bnewsrn.com.br/noticias/geral/menor-preco-nao-garante-vitoria-em-licitacao-decide-justica-em-caso-envolvendo-prefeitura-do-rn.html",
+      "auto": true
+    },
+    {
+      "id": "ac-governo-do-acre-publica-suspensao-de-licitacoes-prorroga-2026-12-23",
+      "data": "2026-12-23",
+      "categoria": "Normas e orientações",
+      "orgao": "Governo do Estado do Acre · Diário Oficial",
+      "orgao_grupo": "AC",
+      "uf": "AC",
+      "titulo": "Governo do Acre publica suspensão de licitações, prorroga contratos e amplia despesas",
+      "resumo": "O Diário Oficial do Estado do Acre registrou a prorrogação de contratos e novas despesas em secretarias estaduais. Uma licitação da área da saúde foi suspensa devido a pedidos de esclarecimento e impugnações pendentes. Também foram lançadas novas concorrências para obras de infraestrutura e habitação.",
+      "fonte": "ac24horas",
+      "url": "https://ac24horas.com/2026/12/23/governo-mantem-contratos-suspende-licitacoes-e-amplia-despesas-na-seguranca-publica/",
       "auto": true
     },
     {
@@ -129,6 +194,32 @@
       "resumo": "A Prefeitura de Mariana concluiu licitação para o serviço de táxi e assinou contratos de concessão para 104 motoristas, após quase 30 anos sem certame na área. Os acordos têm validade de 10 anos, podendo ser prorrogados por igual período, com início previsto para 2027.",
       "fonte": "Conexão 424",
       "url": "https://conexao424.com.br/mariana-regulariza-104-taxistas-apos-quase-30-anos-sem-nova-licitacao/",
+      "auto": true
+    },
+    {
+      "id": "tce-am-tce-am-cobra-explicacoes-sobre-contrato-bilionario-na-2026-12-22",
+      "data": "2026-12-22",
+      "categoria": "Tribunal de Contas",
+      "orgao": "TCE-AM · Conselheiro Luis Fabian Pereira Barbosa",
+      "orgao_grupo": "TCE-AM",
+      "uf": "AM",
+      "titulo": "TCE-AM cobra explicações sobre contrato bilionário na Saúde e aponta falhas",
+      "resumo": "O Tribunal de Contas do Estado do Amazonas notificou gestores e uma organização social para prestarem esclarecimentos sobre supostas irregularidades em seleção e contrato de gestão na saúde. A corte analisou apontamentos de falhas na condução da convocação pública e na execução contratual, mas optou por não suspender os repasses em caráter de urgência antes de ouvir os envolvidos.",
+      "fonte": "AGÊNCIA CENARIUM",
+      "url": "https://agenciacenarium.com.br/contrato-de-r-197-bilhao-na-saude-do-am-tem-suspeitas-de-falhas-e-atrasos-nos-pagamentos/",
+      "auto": true
+    },
+    {
+      "id": "tj-sp-justica-suspende-licitacao-de-transporte-publico-gratu-2026-12-22",
+      "data": "2026-12-22",
+      "categoria": "Justiça / Mandado de segurança",
+      "orgao": "TJ-SP · 1ª Vara",
+      "orgao_grupo": "TJ-SP",
+      "uf": "SP",
+      "titulo": "Justiça suspende licitação de transporte público gratuito em Aparecida por irregularidades no edital",
+      "resumo": "A Justiça suspendeu uma licitação de aproximadamente R$ 9,9 milhões para o transporte público em Aparecida devido a divergências com a lei municipal. O edital previa cobrança de tarifa para turistas, exigência de biometria e idade média da frota acima do limite legal. A administração municipal pode retificar o documento e reabrir os prazos do certame posteriormente.",
+      "fonte": "Band",
+      "url": "https://www.band.com.br/nacional/sp/vale-do-paraiba/justica-suspende-licitacao-do-transporte-publico-gratuito-de-aparecida",
       "auto": true
     },
     {
@@ -948,97 +1039,6 @@
       "resumo": "O Tribunal de Contas dos Municípios da Bahia suspendeu licitação de materiais diversos conduzida pela Prefeitura de Tanquinho. A decisão cautelar aponta irregularidades como o agrupamento de itens em lotes e sobrepreço em produtos. A medida atinge o prefeito, a secretária de Gestão Administrativa e o pregoeiro.",
       "fonte": "Itamaraju Notícias",
       "url": "https://itamarajunoticias.com.br/editorial/bahia/licitacao-de-r-18-milhao-em-tanquinho-e-suspensa-pelo-tcm-ba-veja-motivos/",
-      "auto": true
-    },
-    {
-      "id": "tcm-sp-tcm-sp-cobra-prefeitura-de-sao-paulo-para-regularizar-2026-12-16",
-      "data": "2026-12-16",
-      "categoria": "Tribunal de Contas",
-      "orgao": "TCM-SP · Plenário",
-      "orgao_grupo": "TCM-SP",
-      "uf": "SP",
-      "titulo": "TCM-SP cobra Prefeitura de São Paulo para regularizar contratos de exames laboratoriais",
-      "resumo": "O Tribunal de Contas do Município de São Paulo exigiu que a Prefeitura regularize a contratação de exames laboratoriais na rede pública. A fiscalização apontou uso prolongado de contratos emergenciais e pagamentos por indenização devido a licitações frustradas. A Secretaria Municipal da Saúde recebeu prazo para concluir providências visando uma licitação regular.",
-      "fonte": "NCNews",
-      "url": "https://ncnews.com.br/2026/12/16/tcm-cobra-regularizacao-exames-laboratoriais/",
-      "auto": true
-    },
-    {
-      "id": "tce-sc-tce-sc-suspende-licitacoes-e-proibe-prorrogacao-de-co-2026-12-16",
-      "data": "2026-12-16",
-      "categoria": "Tribunal de Contas",
-      "orgao": "TCE-SC · Plenário",
-      "orgao_grupo": "TCE-SC",
-      "uf": "SC",
-      "titulo": "TCE-SC suspende licitações e proíbe prorrogação de contratos sob análise",
-      "resumo": "O Tribunal de Contas de Santa Catarina determinou a suspensão de licitações que somam R$ 1,2 milhão. A medida também impede a prorrogação de contratos administrativos que estão atualmente sob análise do órgão.",
-      "fonte": "TCE-SC",
-      "url": "https://www.tcesc.tc.br/tcesc-suspende-licitacoes-de-r-12-milhao-e-impede-prorrogacao-de-contratos-em-analise",
-      "auto": true
-    },
-    {
-      "id": "tce-rj-tce-rj-mantem-suspensa-licitacao-milionaria-para-saud-2026-12-16",
-      "data": "2026-12-16",
-      "categoria": "Tribunal de Contas",
-      "orgao": "TCE-RJ · Plenário",
-      "orgao_grupo": "TCE-RJ",
-      "uf": "RJ",
-      "titulo": "TCE-RJ mantém suspensa licitação milionária para saúde em Belford Roxo",
-      "resumo": "O Tribunal de Contas manteve a suspensão de uma concorrência pública de R$ 103,5 milhões da Prefeitura de Belford Roxo para gestão de hospitais e UPAs. A paralisação ocorreu devido ao sigilo indevido no orçamento estimado do edital, impedindo o cálculo adequado pelas empresas. O município deverá corrigir as falhas apontadas ou revogar o procedimento.",
-      "fonte": "NCNews",
-      "url": "https://ncnews.com.br/2026/12/16/tce-suspende-licitacao-saude-belford-roxo/",
-      "auto": true
-    },
-    {
-      "id": "tce-go-tce-go-confirma-suspensao-de-contrato-milionario-da-g-2026-12-16",
-      "data": "2026-12-16",
-      "categoria": "Tribunal de Contas",
-      "orgao": "TCE-GO · Conselheiro Celmar Rech",
-      "orgao_grupo": "TCE-GO",
-      "uf": "GO",
-      "titulo": "TCE-GO confirma suspensão de contrato milionário da Goinfra para obras na GO-411",
-      "resumo": "O Pleno do TCE-GO confirmou medida cautelar que suspende contrato de R$ 154,7 milhões firmado pela Goinfra. A decisão proíbe a emissão de ordem de serviço para a implantação de trecho da rodovia GO-411.",
-      "fonte": "Instagram",
-      "url": "https://www.instagram.com/p/DhAcyDIjrWd/",
-      "auto": true
-    },
-    {
-      "id": "tj-rs-licitacoes-para-concessao-de-quiosques-e-restaurantes-2026-12-16",
-      "data": "2026-12-16",
-      "categoria": "Justiça / Mandado de segurança",
-      "orgao": "TJ-RS · Poder Judiciário",
-      "orgao_grupo": "TJ-RS",
-      "uf": "RS",
-      "titulo": "Licitações para concessão de quiosques e restaurantes em Imbé são suspensas",
-      "resumo": "As licitações municipais para concessão de quiosques e restaurantes foram suspensas devido a instabilidade em plataforma digital e a uma decisão judicial em mandado de segurança. O certame dos restaurantes foi paralisado após apontamentos de ilegalidades no edital, como ausência de anexos técnicos e exigências desproporcionais. Os processos licitatórios deverão ser remarcados pela Prefeitura de Imbé.",
-      "fonte": "Da Praia News",
-      "url": "https://dapraianews.com.br/noticia/10137/licitacoes-para-concessao-de-quiosques-e-restaurantes-em-imbe-estao-suspensas",
-      "auto": true
-    },
-    {
-      "id": "tj-mt-empresa-recem-criada-vence-licitacao-milionaria-de-mad-2026-12-16",
-      "data": "2026-12-16",
-      "categoria": "Operações e investigações",
-      "orgao": "Prefeitura de Aripuanã · Secretaria Municipal",
-      "orgao_grupo": "TJ-MT",
-      "uf": "MT",
-      "titulo": "Empresa recém-criada vence licitação milionária de madeira na Prefeitura de Aripuanã",
-      "resumo": "Uma empresa aberta há poucos meses venceu a maior parte de um processo licitatório no valor de mais de R$ 10 milhões para o fornecimento de madeira à Prefeitura de Aripuanã. A disputa utilizou o sistema de registro de preços para atender a demandas das secretarias municipais.",
-      "fonte": "Repórter MT",
-      "url": "https://www.reportermt.com.br/noticias/empresa-aberta-ha-sete-meses-vence-licitacao-de-r-88-milhoes-para-fornecer-madeira-a-uma-prefeitura-do-interior-de-mt",
-      "auto": true
-    },
-    {
-      "id": "stf-stf-mantem-suspensa-decisao-do-stj-sobre-renovacao-de-co-2026-12-16",
-      "data": "2026-12-16",
-      "categoria": "Justiça / Mandado de segurança",
-      "orgao": "STF · Plenário",
-      "orgao_grupo": "STF",
-      "uf": "BR",
-      "titulo": "STF mantém suspensa decisão do STJ sobre renovação de contrato de radiodifusão",
-      "resumo": "O Plenário do STF negou provimento a agravo regimental e manteve suspensa ordem do STJ que determinava a renovação compulsória de contrato de afiliação de radiodifusão. O colegiado entendeu que a medida imposta pelo STJ afetava a autonomia da concessionária e o interesse público na regularidade do serviço prestado.",
-      "fonte": "atlaspublico.com.br",
-      "url": "https://atlaspublico.com.br/stf/noticias/stf-mantem-suspensa-ordem-do-stj-que-obrigava-renovar-111374",
       "auto": true
     }
   ]
